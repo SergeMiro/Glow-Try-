@@ -1,0 +1,7 @@
+{
+  "name": "GlowTry",
+  "description": "AI-powered virtual try-on for hairstyles and fashion items. Experience luxury beauty and fashion with a soft, feminine touch.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
